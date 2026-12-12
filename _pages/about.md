@@ -1,7 +1,7 @@
 ---
 layout: about
 title: about
-permalink: /
+permalink: /about/
 subtitle: <a href='https://www.smu.edu.sg/'>Singapore Management University</a> · Research Scientist
 
 profile:
